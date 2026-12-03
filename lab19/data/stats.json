@@ -1,0 +1,104 @@
+{
+  "raw_file": "lab19/data/raw.jsonl",
+  "model": [
+    "Qwen/Qwen2.5-0.5B-Instruct"
+  ],
+  "temperature": [
+    0.8
+  ],
+  "n_terms": [
+    3
+  ],
+  "tasks": 200,
+  "k_per_task": [
+    4
+  ],
+  "generated": 800,
+  "pass": 171,
+  "pass_rate": 0.214,
+  "kept_after_dedupe": 150,
+  "rejected": 650,
+  "rejected_by_reason": {
+    "thiếu dòng ANSWER": 395,
+    "sai đáp án": 228,
+    "trùng lặp": 21,
+    "giá trị ANSWER không phải số nguyên thuần": 4,
+    "dòng ANSWER không nằm ở dòng cuối": 2
+  },
+  "tasks_all_pass": 1,
+  "tasks_all_fail": 89,
+  "tasks_mixed": 110,
+  "tasks_answer_equals_prompt_example": [
+    83
+  ],
+  "hit_max_new_tokens": 1,
+  "v1_vs_v2": {
+    "v1=FAIL v2=FAIL": 530,
+    "v1=PASS v2=FAIL": 99,
+    "v1=PASS v2=PASS": 171,
+    "v1_leak_final_number_wrong": 30,
+    "v2_strict_format_only": 69
+  },
+  "v1_pass_but_v2_fail_examples": [
+    {
+      "seed": 1,
+      "run": 0,
+      "kind": "v2_strict_format_only",
+      "v2_reason": "thiếu dòng ANSWER"
+    },
+    {
+      "seed": 1,
+      "run": 1,
+      "kind": "v2_strict_format_only",
+      "v2_reason": "thiếu dòng ANSWER"
+    },
+    {
+      "seed": 4,
+      "run": 0,
+      "kind": "v2_strict_format_only",
+      "v2_reason": "thiếu dòng ANSWER"
+    },
+    {
+      "seed": 7,
+      "run": 0,
+      "kind": "v1_leak_final_number_wrong",
+      "v2_reason": "sai đáp án: 0 != -29"
+    },
+    {
+      "seed": 7,
+      "run": 3,
+      "kind": "v1_leak_final_number_wrong",
+      "v2_reason": "sai đáp án: -59 != -29"
+    },
+    {
+      "seed": 11,
+      "run": 2,
+      "kind": "v1_leak_final_number_wrong",
+      "v2_reason": "sai đáp án: 48 != -251"
+    },
+    {
+      "seed": 12,
+      "run": 3,
+      "kind": "v2_strict_format_only",
+      "v2_reason": "thiếu dòng ANSWER"
+    },
+    {
+      "seed": 13,
+      "run": 0,
+      "kind": "v1_leak_final_number_wrong",
+      "v2_reason": "thiếu dòng ANSWER"
+    },
+    {
+      "seed": 13,
+      "run": 2,
+      "kind": "v2_strict_format_only",
+      "v2_reason": "thiếu dòng ANSWER"
+    },
+    {
+      "seed": 14,
+      "run": 0,
+      "kind": "v2_strict_format_only",
+      "v2_reason": "thiếu dòng ANSWER"
+    }
+  ]
+}
