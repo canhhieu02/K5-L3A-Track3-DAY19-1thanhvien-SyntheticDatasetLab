@@ -65,5 +65,5 @@ Output rỗng, `None` hoặc dài hơn 3000 ký tự đều FAIL. Lỗi của ch
 - File: `lab19/` (code, `data/raw.jsonl`, `data/kept.jsonl`, `data/rejected.jsonl`, `data/stats.json`, `data/pilot/`).
 - Tính lại số sinh / giữ / loại: `python lab19/filter.py lab19/data/raw.jsonl lab19/data`, kết quả lưu ở `lab19/data/stats.json`.
 - Test: `python -m pytest lab19` cho 30 passed. Kiểm từng bước: `python lab19/process_check.py lab19/data/kept.jsonl`.
-- Mã commit: điền sau khi commit.
+- Mã commit: `1226049` (code, dataset, README, TEAM.md).
 - Tình trạng phần chưa làm: chưa có người chấm tay. Mới có AI assistant đọc 30 mẫu ngẫu nhiên, và chỉ đọc đoạn cuối mỗi output. Điều này đã ghi trong README.
